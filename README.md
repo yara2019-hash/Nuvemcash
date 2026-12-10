@@ -1,59 +1,335 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# ☁️ NuvemCash
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Sistema de gestão financeira pessoal desenvolvido com **Laravel 12**, **PHP 8.2**, **MySQL** e **Tailwind CSS**, criado para ajudar usuários a organizarem suas finanças de forma simples, segura e eficiente.
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 📖 Sobre o Projeto
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+O **NuvemCash** é uma plataforma web desenvolvida para facilitar o controle financeiro pessoal através do gerenciamento de receitas, despesas e categorias financeiras. O sistema oferece uma interface moderna e responsiva, além de recursos de autenticação segura, recuperação de senha por e-mail e organização automática de categorias.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+O projeto foi construído seguindo o padrão arquitetural **MVC (Model-View-Controller)** do Laravel, garantindo maior organização, escalabilidade e manutenção do código.
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+## ✨ Funcionalidades
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 🔐 Autenticação e Segurança
 
-## Laravel Sponsors
+- Cadastro de novos usuários
+- Login seguro com gerenciamento de sessões
+- Criptografia de senhas utilizando Bcrypt
+- Recuperação de senha por e-mail
+- Geração de tokens seguros para redefinição de senha
+- Proteção de rotas através de Middlewares
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+### 📁 Categorias Automáticas
 
-### Premium Partners
+Ao criar uma conta, o sistema gera automaticamente categorias iniciais para facilitar o uso da plataforma, permitindo o cadastro de movimentações financeiras sem configurações prévias.
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+### 💰 Controle Financeiro
 
-## Contributing
+- Cadastro de receitas
+- Cadastro de despesas
+- Edição de lançamentos
+- Exclusão de lançamentos
+- Organização por categorias
+- Histórico financeiro individual por usuário
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### 📊 Dashboard
 
-## Code of Conduct
+- Visão geral das movimentações financeiras
+- Interface padronizada
+- Navegação intuitiva
+- Layout responsivo para diferentes dispositivos
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### 🛡️ Separação de Ambientes
 
-## Security Vulnerabilities
+O sistema possui layouts distintos para:
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+- Usuários visitantes
+- Usuários autenticados
 
-## License
+Garantindo maior segurança e organização da aplicação.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+---
+
+## 🏗️ Tecnologias Utilizadas
+
+### Back-end
+
+- PHP 8.2
+- Laravel 12
+- Eloquent ORM
+
+### Front-end
+
+- Blade Templates
+- Tailwind CSS
+- Vite
+
+### Banco de Dados
+
+- MySQL
+
+### Serviços
+
+- Laravel Mail
+- Password Broker
+
+---
+
+## 📂 Estrutura do Projeto
+
+```text
+NuvemCash/
+├── app/
+│   ├── Http/
+│   ├── Models/
+│   └── Providers/
+│
+├── bootstrap/
+├── config/
+├── database/
+│   ├── migrations/
+│   └── seeders/
+│
+├── public/
+├── resources/
+│   ├── css/
+│   ├── js/
+│   └── views/
+│
+├── routes/
+│   └── web.php
+│
+├── storage/
+├── tests/
+└── vendor/
+```
+
+---
+
+## 🗄️ Banco de Dados
+
+O sistema utiliza um banco de dados relacional MySQL contendo as principais tabelas:
+
+```text
+users
+sessions
+password_reset_tokens
+categories
+transactions
+```
+
+### Relacionamentos
+
+- Um usuário possui várias categorias.
+- Um usuário possui várias movimentações financeiras.
+- Cada movimentação pertence a uma categoria.
+- Cada categoria pertence a um usuário.
+
+---
+
+## 🚀 Instalação
+
+### Pré-requisitos
+
+Antes de iniciar, certifique-se de possuir:
+
+- PHP 8.2 ou superior
+- Composer
+- MySQL
+- Node.js
+- NPM
+
+Extensões PHP necessárias:
+
+```text
+pdo_mysql
+mbstring
+openssl
+curl
+```
+
+---
+
+## 1️⃣ Clonar o Repositório
+
+```bash
+git clone https://github.com/yara2019-hash/Nuvemcash.git
+cd Nuvemcash
+```
+
+---
+
+## 2️⃣ Instalar Dependências do Laravel
+
+```bash
+composer install
+```
+
+---
+
+## 3️⃣ Instalar Dependências Front-end
+
+```bash
+npm install
+npm run build
+```
+
+---
+
+## 4️⃣ Configurar Variáveis de Ambiente
+
+Crie o arquivo `.env`:
+
+```bash
+cp .env.example .env
+```
+
+Configure as seguintes informações:
+
+```env
+APP_NAME=NuvemCash
+APP_ENV=local
+APP_KEY=
+APP_DEBUG=true
+APP_URL=http://127.0.0.1:8000
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=nuvemcash
+DB_USERNAME=root
+DB_PASSWORD=
+
+MAIL_MAILER=smtp
+MAIL_HOST=smtp.gmail.com
+MAIL_PORT=587
+MAIL_USERNAME=seu-email@gmail.com
+MAIL_PASSWORD=sua_senha_de_app
+MAIL_ENCRYPTION=tls
+MAIL_FROM_ADDRESS=seu-email@gmail.com
+MAIL_FROM_NAME="${APP_NAME}"
+```
+
+---
+
+## 5️⃣ Gerar a Chave da Aplicação
+
+```bash
+php artisan key:generate
+```
+
+---
+
+## 6️⃣ Criar o Banco de Dados
+
+No MySQL:
+
+```sql
+CREATE DATABASE nuvemcash;
+```
+
+---
+
+## 7️⃣ Executar as Migrations
+
+```bash
+php artisan migrate
+```
+
+---
+
+## 8️⃣ Limpar o Cache
+
+```bash
+php artisan config:clear
+php artisan cache:clear
+php artisan route:clear
+php artisan view:clear
+```
+
+---
+
+## 9️⃣ Iniciar o Sistema
+
+```bash
+php artisan serve
+```
+
+---
+
+## 🌐 Acessar a Aplicação
+
+Após iniciar o servidor, acesse:
+
+```text
+http://127.0.0.1:8000
+```
+
+Crie uma conta e comece a gerenciar suas finanças.
+
+---
+
+## 📸 Imagens do Projeto
+
+### Tela de Login
+
+Insira aqui uma captura de tela da página de login.
+
+### Dashboard
+
+Insira aqui uma captura de tela do dashboard principal.
+
+### Receitas e Despesas
+
+Insira aqui capturas de tela das funcionalidades de movimentações financeiras.
+
+---
+
+## 🔒 Segurança
+
+O sistema implementa diversas boas práticas de segurança:
+
+- Senhas criptografadas com Bcrypt
+- Proteção CSRF nativa do Laravel
+- Sessões armazenadas no banco de dados
+- Recuperação de senha por token temporário
+- Controle de acesso através de Middlewares
+- Validação de formulários no servidor
+
+---
+
+## 📚 Arquitetura
+
+O projeto utiliza a arquitetura MVC:
+
+### Model
+
+Responsável pela comunicação com o banco de dados através do Eloquent ORM.
+
+### View
+
+Responsável pela interface do usuário utilizando Blade e Tailwind CSS.
+
+### Controller
+
+Responsável por processar as regras de negócio e intermediar as requisições da aplicação.
+
+---
+
+## 👩‍💻 Desenvolvido por
+
+**Yara Freitas**
+
+GitHub: https://github.com/yara2019-hash
+
+---
+
+## 📄 Licença
+
+Este projeto foi desenvolvido para fins acadêmicos e de aprendizado.
+
+Sinta-se livre para estudar, adaptar e contribuir com melhorias para o projeto.
